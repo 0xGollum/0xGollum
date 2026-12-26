@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/banner.png?v=5" alt="0xGollum — tools that watch, alert and automate" width="100%">
+<img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/banner.png?v=5" alt="0xGollum: tools that watch, alert and automate" width="100%">
 
 **Need data or an app? I build it for you.**
 
 [![Hire me on Fiverr](https://img.shields.io/badge/Fiverr-Hire_me-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/crabe666)
-[![Apify](https://img.shields.io/badge/Apify-32_data_actors-97D700?logo=apify&logoColor=white)](https://apify.com/0xgollum)
-[![Google Play](https://img.shields.io/badge/Google_Play-2_apps-3DDC84?logo=googleplay&logoColor=white)](#-mobile-apps)
+[![Apify](https://img.shields.io/badge/Apify-Data_actors-97D700?logo=apify&logoColor=white)](https://apify.com/0xgollum)
+[![Google Play](https://img.shields.io/badge/Apps-iPhone_%26_Android-3DDC84?logo=googleplay&logoColor=white)](https://0xgollum.github.io/)
+[![T-shirts](https://img.shields.io/badge/TeePublic-T--shirts-F2C230)](https://www.teepublic.com/user/xgollum)
 
 </div>
 
@@ -16,8 +17,8 @@
 
 | You need | I deliver | See my work |
 |---|---|---|
-| **A scraper or a data feed** | A custom [Apify](https://apify.com/0xgollum) actor that collects, cleans and delivers the data you need, on a schedule, and alerts you when something changes | [32 live actors →](https://github.com/0xGollum/Apify) |
-| **A mobile app** | A clean Android and iPhone app, from idea to the store | [X Light, Ike →](#-mobile-apps) |
+| **A scraper or a data feed** | A custom [Apify](https://apify.com/0xgollum) actor that collects, cleans and delivers the data you need, on a schedule, and alerts you when something changes | [Live actors →](https://github.com/0xGollum/Apify) |
+| **A mobile app** | A clean Android and iPhone app, from idea to the store | [My apps and games →](#-mobile-apps) |
 | **Old photos restored** | Scratches and damage repaired, optional colorization | [Before / after →](#️-photo-restoration) |
 
 **▶ [Tell me what you need on Fiverr](https://www.fiverr.com/crabe666)** · or open an issue on any repo.
@@ -34,7 +35,7 @@ Not raw scrapes: tools that watch a source non-stop and tell you *what just chan
 | 🎯 **B2B intent & lead generation** | Funding, hiring and buying signals, review-crisis radar, contact verification |
 | 🤖 **AI-ready** | Signal Hub MCP: give your agent every signal, no dashboard |
 
-**▶ Browse all 32 actors → [github.com/0xGollum/Apify](https://github.com/0xGollum/Apify)** · [apify.com/0xgollum](https://apify.com/0xgollum)
+**▶ Browse all the actors → [github.com/0xGollum/Apify](https://github.com/0xGollum/Apify)** · [apify.com/0xgollum](https://apify.com/0xgollum)
 
 ---
 
@@ -58,13 +59,24 @@ When I'm not building signals, I ship small things I'd want to use myself.
 
 ### 📱 Mobile apps
 
-| | App | Android | iPhone |
+| | App | iPhone | Android |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight: 500+ themes, widget, background torch, 11 languages. Free, no account. | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) | [TestFlight beta](https://testflight.apple.com/join/Mj9y8zvb) |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-ike.png" width="64"> | **Ike**<br>The Eisenhower matrix in your pocket: sort tasks by urgency and importance, tick, archive, back up, 11 languages. | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.ike) | [TestFlight beta](https://testflight.apple.com/join/NYXZnDFW) |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-bottlebuddies.png" width="64"> | **Bottle Buddies**<br>A cute water-sort puzzle where the bottles have faces. | Coming soon | [TestFlight beta](https://testflight.apple.com/join/vDM61tsM) |
+| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-bottlebuddies.png" width="64"> | **Bottle Buddies**<br>A cute water-sort puzzle where the bottles have faces. | [**App Store**](https://apps.apple.com/app/id6834883010) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.bottle_buddies) |
+| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-hodlking.png" width="64"> | **HODL King**<br>Hold the button. Breathe. If you let go, you lose. | [**App Store**](https://apps.apple.com/app/id6849638276) | Coming soon |
+| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-ike.png" width="64"> | **Ike**<br>Your to-do list in four boxes: sort tasks by urgency and importance, tick, archive, back up. | [**App Store**](https://apps.apple.com/app/id6834740790) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.ike) |
+| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight, with 500+ themes. No account. | [**App Store**](https://apps.apple.com/app/id6834740446) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) |
 
-*iPhone versions are in public beta through TestFlight (10 spots per app): your feedback shapes the final release.* [Android screenshots and details →](https://github.com/0xGollum/Android)
+All free. [See them all on one page →](https://0xgollum.github.io/) · [Screenshots →](https://github.com/0xGollum/Android)
+
+---
+
+### 👕 T-shirts
+
+Funny retro designs for busy brains.
+
+<a href="https://www.teepublic.com/user/xgollum"><img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/tshirts.jpg" alt="Four T-shirt designs" width="100%"></a>
+
+**[▶ Visit the T-shirt shop →](https://www.teepublic.com/user/xgollum)**
 
 ---
 
@@ -89,6 +101,6 @@ Old, damaged family photos brought back to life: scratches, stains and noise rep
 
 <div align="center">
 
-📬 Questions or custom work? Open an issue on any repo or find me on [X](https://x.com/Gollum0x58577).
+📬 Questions or custom work? Open an issue on any repo or find me on [X](https://x.com/Gollum0x58577). [All my links](https://linktr.ee/0xGollum).
 
 </div>
