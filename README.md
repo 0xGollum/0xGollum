@@ -1,118 +1,75 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/banner.png?v=5" alt="0xGollum: tools that watch, alert and automate" width="100%">
+<img src="assets/banner.jpg" alt="0xGollum: apps, data, automation. Made in a cave, shipped worldwide." width="100%">
 
-**Need data or an app? I build it for you.**
-
-[![Hire me on Fiverr](https://img.shields.io/badge/Fiverr-Hire_me-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/crabe666)
-[![Apify](https://img.shields.io/badge/Apify-Data_actors-97D700?logo=apify&logoColor=white)](https://apify.com/0xgollum)
-[![Google Play](https://img.shields.io/badge/Apps-iPhone_%26_Android-3DDC84?logo=googleplay&logoColor=white)](https://0xgollum.github.io/)
-[![T-shirts](https://img.shields.io/badge/TeePublic-T--shirts-F2C230)](https://www.teepublic.com/user/xgollum)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Custom_work-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/crabe666)
+[![Apps](https://img.shields.io/badge/Apps-iPhone_%26_Android-FFC43D?style=for-the-badge)](https://0xgollum.github.io/)
+[![Apify](https://img.shields.io/badge/Apify-Data_actors-97D700?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/0xgollum)
 
 </div>
 
----
+## 🛠️ What the cave can do for you
 
-## 🛠️ What I can build for you
-
-| You need | I deliver | See my work |
-|---|---|---|
-| **A scraper or a data feed** | A custom [Apify](https://apify.com/0xgollum) actor that collects, cleans and delivers the data you need, on a schedule, and alerts you when something changes | [Live actors →](https://github.com/0xGollum/Apify) |
-| **A mobile app** | A clean Android and iPhone app, from idea to the store | [My apps and games →](#-mobile-apps) |
-| **Old photos restored** | Scratches and damage repaired, optional colorization | [Before / after →](#️-photo-restoration) |
-
-**▶ [Tell me what you need on Fiverr](https://www.fiverr.com/crabe666)** · or open an issue on any repo.
-
-
-
-## 📡 Proof of work · Signal feeds on Apify
-
-Not raw scrapes: tools that watch a source non-stop and tell you *what just changed that's worth acting on* — a price shortening before a race, unusual option volume landing today, a company that just filed to raise money. Small structured datasets, built to run on a schedule.
-
-| | |
+| You bring | You leave with |
 |---|---|
-| 📈 **Betting & trading signals** | Unusual options flow, horse-racing odds movers, funding-rate arbitrage, prediction-market gaps |
-| 🎯 **B2B intent & lead generation** | Funding, hiring and buying signals, review-crisis radar, contact verification |
-| 🤖 **AI-ready** | Signal Hub MCP: give your agent every signal, no dashboard |
+| 📡 **A source to watch** | Clean data on a schedule, and an alert when something changes |
+| 📱 **An app idea** | A finished iPhone and Android app, from first sketch to the stores |
+| 🖼️ **An old, damaged photo** | Scratches and stains repaired, colors added if you like |
 
-**▶ Browse all the actors → [github.com/0xGollum/Apify](https://github.com/0xGollum/Apify)** · [apify.com/0xgollum](https://apify.com/0xgollum)
+<img src="assets/restoration-1.jpg" alt="An old portrait: original, restored, colorized" width="100%">
 
----
+<details>
+<summary>One more before and after</summary>
+<br>
+<img src="assets/restoration-2.jpg" alt="An old group photo: original, restored, colorized" width="100%">
+</details>
 
-## 🤖 Hands-on with AI
+**[▶ Tell the cave what you need](https://www.fiverr.com/crabe666)**
 
-I use AI every day, and I don't take its word for it.
+## 💍 The precious things
 
-| | |
-|---|---|
-| 🔍 **Checking AI answers** | Made-up facts, outdated info, ignored instructions: I look for them, check against real sources, and get them fixed |
-| 🖥️ **Running it at home** | Local text and image models on my own graphics card (Ollama, ComfyUI) |
-| 🎨 **Making things with it** | Apps, T-shirt designs, music, photo restoration: AI-assisted, then tested and picked by a human |
+### Apps and games
 
----
+<table>
+<tr>
+<td align="center" width="25%"><img src="assets/icon-bottlebuddies.png" width="96" alt="Bottle Buddies icon"><br><b>Bottle Buddies</b><br>Pour, sort, make the bottles smile.<br><br><a href="https://apps.apple.com/app/id6834883010">iPhone</a> · <a href="https://play.google.com/store/apps/details?id=com.oxgollum.bottle_buddies">Android</a></td>
+<td align="center" width="25%"><img src="assets/icon-hodlking.png" width="96" alt="HODL King icon"><br><b>HODL King</b><br>Hold the button. Let go, you lose.<br><br><a href="https://apps.apple.com/app/id6849638276">iPhone</a> · Android soon</td>
+<td align="center" width="25%"><img src="assets/icon-ike.png" width="96" alt="Ike icon"><br><b>Ike</b><br>A messy day, sorted in four boxes.<br><br><a href="https://apps.apple.com/app/id6834740790">iPhone</a> · <a href="https://play.google.com/store/apps/details?id=com.oxgollum.ike">Android</a></td>
+<td align="center" width="25%"><img src="assets/icon-xlight.png" width="96" alt="X Light icon"><br><b>X Light</b><br>One tap, and the cave is bright.<br><br><a href="https://apps.apple.com/app/id6834740446">iPhone</a> · <a href="https://play.google.com/store/apps/details?id=com.oxgollum.xlight">Android</a></td>
+</tr>
+</table>
 
-## ⚙️ n8n workflow templates
+All free. **[See the screenshots →](https://github.com/0xGollum/Apps)**
 
-Five published, tested end to end, ready to import. Each one runs on free tiers and posts to Telegram.
+### Data that taps you on the shoulder
 
-| Template | What it does |
-|---|---|
-| [Crypto funding-rate alerts](https://n8n.io/workflows/19910) | CoinGecko funding rates → Telegram |
-| [Grouped GitHub release alerts](https://n8n.io/workflows/20303) | New releases, grouped, with an optional AI summary |
-| [SSL certificate expiry alerts](https://n8n.io/workflows/20933) | Know before a certificate expires |
-| [Daily crypto fear & greed report](https://n8n.io/workflows/21113) | One clean market-mood message every day |
-| [Horse-racing odds movement alerts](https://n8n.io/workflows/22126) | Odds movers with Apify, straight to Telegram |
+Tools that watch a source and report only what just changed: odds moving before a race, unusual options volume, a company that just raised money.
 
----
+**[Browse the Apify actors →](https://github.com/0xGollum/Apify)**
 
-## 🧩 Side projects
+### Ready-made automations
 
-When I'm not building signals, I ship small things I'd want to use myself.
+Five n8n templates, tested and ready to import, alerts straight to Telegram:
+[crypto funding rates](https://n8n.io/workflows/19910) · [GitHub releases](https://n8n.io/workflows/20303) · [SSL certificates](https://n8n.io/workflows/20933) · [crypto fear & greed](https://n8n.io/workflows/21113) · [horse-racing odds](https://n8n.io/workflows/22126)
 
-### 📱 Mobile apps
+### AI, but verified
 
-| | App | iPhone | Android |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-bottlebuddies.png" width="64"> | **Bottle Buddies**<br>A cute water-sort puzzle where the bottles have faces. | [**App Store**](https://apps.apple.com/app/id6834883010) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.bottle_buddies) |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-hodlking.png" width="64"> | **HODL King**<br>Hold the button. Breathe. If you let go, you lose. | [**App Store**](https://apps.apple.com/app/id6849638276) | Coming soon |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-ike.png" width="64"> | **Ike**<br>Your to-do list in four boxes: sort tasks by urgency and importance, tick, archive, back up. | [**App Store**](https://apps.apple.com/app/id6834740790) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.ike) |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight, with 250+ glowing buttons to pick from. No account. | [**App Store**](https://apps.apple.com/app/id6834740446) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) |
+AI lends a hand all over this page, and some of it runs locally, right here in the cave. Nobody takes its word for it, though: made-up facts, stale info and ignored instructions get caught, checked against real sources and fixed.
 
-All free. [See them all on one page →](https://0xgollum.github.io/) · [Screenshots →](https://github.com/0xGollum/Apps)
+## 🎸 Just for fun
 
----
+<a href="https://www.teepublic.com/user/xgollum"><img src="assets/tshirts.jpg" alt="Eight T-shirt designs: graffiti animals and black metal skulls" width="100%"></a>
 
-### 👕 T-shirts
+👕 **[T-shirts for busy brains →](https://www.teepublic.com/user/xgollum)** Graffiti animals or black metal, pick your mood.
 
-Funny designs for busy brains: graffiti animals, and now a black metal series. 100 designs online.
-
-<a href="https://www.teepublic.com/user/xgollum"><img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/tshirts.jpg?v=2" alt="Eight T-shirt designs" width="100%"></a>
-
-**[▶ Visit the T-shirt shop →](https://www.teepublic.com/user/xgollum)**
-
----
-
-### 📻 The Last Signal — 24/7 dark synth radio
-
-A live radio channel that never sleeps: original music made with AI tools, rainy cyberpunk visuals, distant thunder. Turn the radio on, the signal is still here.
-
-[**▶ Tune in on YouTube →**](https://www.youtube.com/@lastsignal-radio)
-
----
-
-### 🖼️ Photo restoration
-
-Old, damaged family photos brought back to life: scratches, stains and noise repaired, then (optionally) colorized with natural tones. Original → restored → colorized:
-
-<img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/restoration-1.jpg" width="100%">
-<img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/restoration-2.jpg" width="100%">
-
-**[▶ Order a restoration on Fiverr →](https://www.fiverr.com/crabe666)**
+📻 **[The Last Signal →](https://www.youtube.com/@lastsignal-radio)** A dark synth radio for rainy nights.
 
 ---
 
 <div align="center">
 
-📬 Questions or custom work? Open an issue on any repo or find me on [X](https://x.com/Gollum0x58577). [All my links](https://linktr.ee/0xGollum).
+[Every link in one place](https://linktr.ee/0xGollum) · [X](https://x.com/Gollum0x58577) · 0xgollum@gmail.com
+
+<sub>No rings were harmed in the making of this page.</sub>
 
 </div>
