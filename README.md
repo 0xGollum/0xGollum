@@ -78,7 +78,7 @@ When I'm not building signals, I ship small things I'd want to use myself.
 | <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-ike.png" width="64"> | **Ike**<br>Your to-do list in four boxes: sort tasks by urgency and importance, tick, archive, back up. | [**App Store**](https://apps.apple.com/app/id6834740790) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.ike) |
 | <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight, with 250+ glowing buttons to pick from. No account. | [**App Store**](https://apps.apple.com/app/id6834740446) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) |
 
-All free. [See them all on one page →](https://0xgollum.github.io/) · [Screenshots →](https://github.com/0xGollum/Android)
+All free. [See them all on one page →](https://0xgollum.github.io/) · [Screenshots →](https://github.com/0xGollum/Apps)
 
 ---
 
