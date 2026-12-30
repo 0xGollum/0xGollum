@@ -39,6 +39,18 @@ Not raw scrapes: tools that watch a source non-stop and tell you *what just chan
 
 ---
 
+## 🤖 Hands-on with AI
+
+I use AI every day, and I don't take its word for it.
+
+| | |
+|---|---|
+| 🔍 **Checking AI answers** | Made-up facts, outdated info, ignored instructions: I look for them, check against real sources, and get them fixed |
+| 🖥️ **Running it at home** | Local text and image models on my own graphics card (Ollama, ComfyUI) |
+| 🎨 **Making things with it** | Apps, T-shirt designs, music, photo restoration: AI-assisted, then tested and picked by a human |
+
+---
+
 ## ⚙️ n8n workflow templates
 
 Five published, tested end to end, ready to import. Each one runs on free tiers and posts to Telegram.
@@ -64,7 +76,7 @@ When I'm not building signals, I ship small things I'd want to use myself.
 | <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-bottlebuddies.png" width="64"> | **Bottle Buddies**<br>A cute water-sort puzzle where the bottles have faces. | [**App Store**](https://apps.apple.com/app/id6834883010) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.bottle_buddies) |
 | <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-hodlking.png" width="64"> | **HODL King**<br>Hold the button. Breathe. If you let go, you lose. | [**App Store**](https://apps.apple.com/app/id6849638276) | Coming soon |
 | <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-ike.png" width="64"> | **Ike**<br>Your to-do list in four boxes: sort tasks by urgency and importance, tick, archive, back up. | [**App Store**](https://apps.apple.com/app/id6834740790) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.ike) |
-| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight, with 500+ themes. No account. | [**App Store**](https://apps.apple.com/app/id6834740446) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) |
+| <img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/icon-xlight.png" width="64"> | **X Light**<br>The one-tap flashlight, with 250+ glowing buttons to pick from. No account. | [**App Store**](https://apps.apple.com/app/id6834740446) | [**Google Play**](https://play.google.com/store/apps/details?id=com.oxgollum.xlight) |
 
 All free. [See them all on one page →](https://0xgollum.github.io/) · [Screenshots →](https://github.com/0xGollum/Android)
 
@@ -72,9 +84,9 @@ All free. [See them all on one page →](https://0xgollum.github.io/) · [Screen
 
 ### 👕 T-shirts
 
-Funny retro designs for busy brains.
+Funny designs for busy brains: graffiti animals, and now a black metal series. 100 designs online.
 
-<a href="https://www.teepublic.com/user/xgollum"><img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/tshirts.jpg" alt="Four T-shirt designs" width="100%"></a>
+<a href="https://www.teepublic.com/user/xgollum"><img src="https://raw.githubusercontent.com/0xGollum/0xGollum/main/assets/tshirts.jpg?v=2" alt="Eight T-shirt designs" width="100%"></a>
 
 **[▶ Visit the T-shirt shop →](https://www.teepublic.com/user/xgollum)**
 
